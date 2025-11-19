@@ -1,5 +1,7 @@
 # LangChain 1.0 Example
 
+> 랭체인 1.0 예제 코드 작성
+
 This project is an example of LangChain 1.0.
 
 ## Environment Setup
